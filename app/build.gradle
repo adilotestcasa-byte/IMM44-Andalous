@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.imm44.andalous'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.imm44.andalous'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+}
